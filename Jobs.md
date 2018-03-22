@@ -57,9 +57,9 @@ A Job holds messages about a specific topic.  This will allow you to reply to me
 messages.  Jobs may have many messages, but may only belong to one bucket at a time.
 
 Job objects have the following attributes:
-    * A header - This holds meta information (sender, date/time, jobid, hash and bucket info)
-    * A body - This is the actual message body itself.
-    * A footer - if any pertinent info is neccessary about the job, it will display here
+* A header - This holds meta information (sender, date/time, jobid, hash and bucket info)
+* A body - This is the actual message body itself.
+* A footer - if any pertinent info is neccessary about the job, it will display here
     
 ##### Commands
 
@@ -70,8 +70,8 @@ The only thing jobs does to messages is add a slight layer of handling to them t
 Messages use a unique hash as a msgid to associate replies with them.  
 
 The following tags exist on messages (all under the category of jobs)
-    * "Job:JID" where the JID is a unique hex hash.
-    * "Reply:X" where X is either Root (a root level reply) or the parent message hash id 
-    * "U" defines a 'new' or unread job. Once this job has been read by a recipient, it will remove the tag.
+* "Job:JID" where the JID is a unique hex hash.
+* "Reply:X" where X is either Root (a root level reply) or the parent message hash id
+* "U" defines a 'new' or unread job. Once this job has been read by a recipient, it will remove the tag.
 
 ##### Commands
