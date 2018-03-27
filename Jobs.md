@@ -56,12 +56,253 @@ _(* - This is only applicable if you have a bbsys on your server.)_
 A Job holds messages about a specific topic.  This will allow you to reply to messages and perform different operations on these
 messages.  Jobs may have many messages, but may only belong to one bucket at a time.
 
-Job objects have the following attributes:
+Jobs have the following sections:
 * A header - This holds meta information (sender, date/time, jobid, hash and bucket info)
+    - basic headers are implemented
 * A body - This is the actual message body itself.
+    - Currently we do no proccessing to the actual body of the message itself.  Just
+    slap it in and go.
 * A footer - if any pertinent info is neccessary about the job, it will display here
-    
+    - footers are not yet implemented
+* Replies - Any replies sent to the job or messages within the job.
+    - replies are not yet implemented
+
+###### Job object:
+The job object has the following attributes:
+* `action_list` - valid actions performed on a job
+* `tagged` - returns any objects tagged to access this job
+* `actions_list` - actions that have been performed on this job
+* `assigned_to` - people/person this job is assigned to
+* `assigned_by` - who assigned this job
+* `bucket` - which bucket the job is held in
+* `due` - due date of job
+* `locked` - boolean
+* `status` - current status of job (created with NEW)
+* `tagged` - people tagged in job
+* `title` - title of job
+* `priority` - priority of job
+
 ##### Commands
+The following commands are going to be available for jobs.  I will be explaining my process here as I go.
+
+#### `+job/<all|mine|new>`:
+_List all/yours/new jobs_
+###### `+job/all`:
+ The jobs system should search all buckets a character has access to and return all
+jobs in a list.  By default the sort type is from oldest to newest in descending order
+Any jobs that are claimed by a character should show up in a (configurable) color.
+Any jobs that a character has participated in a discussion of should show up in a
+different (configurable) color. Jobs that are tagged for the character show up in a
+third (configurable) color.
+* not implemented yet
+
+###### `+job/mine`:
+The jobs system should search all buckets a character has access to and return only jobs
+that character has claimed or been assigned to in one (configuragle) color.  Jobs the character
+has participated in show up as a different (configurable) color.  Jobs that are not claimed by,
+tagged with or participated in by a character are not displayed.
+* not implemented yet
+
+######  `+job/new`:
+The jobs system should search all buckets a character has access to and return only jobs
+that have been added to the system since the last time the character checked the jobs. (including
+jobs that have been newly commented).
+* not implemented yet
+
+#### `+job/act <#>`:
+_Display actions on a job_
+This command should show a summary of all actions performed on a job, the date it was done,
+the person who did it, and the first few characters of any text added by that action.
+* not implemented yet
+
+#### `+job/reply <#>[/#]=<reply>`:
+_Replies to a job or a reply on a job_
+If the second switch is omitted, it replies directly to the root message of the job.
+If the second switch is included, it replies to a comment on the job instead.
+* not implemented yet
+
+#### `+job/all <#>`:
+_Displays all comments in a job_
+
+* not implemented yet
+#### `+job/approve <#>=<comment>`:
+_Approve a player request_
+* not implemented yet
+
+#### `+job/assign <#>=<<player>|none>`:
+_Assign a job to player_
+* not implemented yet
+
+#### `+job/catchup`:
+_Clears new jobs_
+* not implemented yet
+
+#### `+job/checkin <#>`:
+_Checks in a job_
+* not implemented yet
+
+#### `+job/checkout <#>`:
+_Checks out a job_
+* not implemented yet
+
+#### `+job/claim <#>`:
+_Assign a job to yourself_
+* not implemented yet
+
+#### `+job/clean`:
+_Remove non-players from job data_
+* not implemented yet
+
+#### `+job/clone <#>`:
+_Clones a job_
+* not implemented yet
+
+#### `+job/complete <#>=<comment>`:
+_Complete a job_
+* not implemented yet
+
+#### `+job/create <bucket>/<title>=<comments>`:
+_Create a job manually_
+* not implemented yet
+
+#### `+job/credits`:
+_Display credit information_
+* not implemented yet
+
+#### `+job/delete <#>`:
+_Delete a job (Bucket admin)_
+* not implemented yet
+
+#### `+job/deny <#>=<comment>`:
+_Deny a player request_
+* not implemented yet
+
+#### `+job/due <#>=<<date>|none>`:
+_Set job due date_
+* not implemented yet
+
+#### `+job/edit <#>/<entry #>=<old>/<new>`:
+_Edits a job_
+* not implemented yet
+
+#### `+job/esc <#>=<green|yellow|red>`:
+_Escalate a job's priority_
+* not implemented yet
+
+#### `+job/help <#>`:
+_Display help for a job's bucket_
+* not implemented yet
+
+#### `+job/last <#>=<X>`:
+_List last <X> entries in <#>_
+* not implemented yet
+
+#### `+job/list <bucket>`:
+_List all jobs in <bucket>_
+* not implemented yet
+
+#### `+job/lock <#>`:
+_Locks a job and prevents changes_
+* not implemented yet
+
+#### `+job/log <#>`:
+_Logs a job_
+* not implemented yet
+
+#### `+job/mail <#>=<message>`:
+_Mails opener with <message>_
+* not implemented yet
+
+#### `+job/merge <source>=<destination>`:
+_Merge <source> into <destination>_
+* not implemented yet
+
+#### `+job/overdue`:
+_List overdue jobs_
+* not implemented yet
+
+#### `+job/publish <#>=<comment>`:
+_Publishes a job or <comment>_
+* not implemented yet
+
+#### `+job/query <players>/<title>=<query>`:
+_Sends a query to <players>_
+* not implemented yet
+
+#### `+job/rename <#>=<name>`:
+_Rename a job_
+* not implemented yet
+
+#### `+job/reports [<report>]`:
+_Get a report_
+* not implemented yet
+
+#### `+job/search <pattern>`:
+_Search jobs for <pattern>_
+* not implemented yet
+
+#### `+job/select <expression>`:
+_List jobs matching <expression>_
+* not implemented yet
+
+#### `+job/set <#>=<status>`:
+_Set progress status on a job_
+* not implemented yet
+
+#### `+job/sortby` \[alpha|date|priorty\]\[/asc|dec\]:
+_Sets the character's sort method_
+
+This command is coded to return the caller's sortby settings if nothing is input, otherwise it sets
+the sort method and direction (defaults to descending) The sortby on a character determines the method of
+sorting the various displays of the jobs commands output.  The following sort methods will be supported:
+
+- Alpha - This sorts alphabetically by bucket
+- Date - This sorts by date
+- Priorty - This sorts by job priority
+
+if /asc or /des is included it will prioritize the sort either ascending or descending.  Descending
+is the default.
+* not implemented yet
+
+#### `+job/source <#>=<player list>`:
+_Changes opened-by to <player list>_
+* not implemented yet
+
+#### `+job/summary <#>`:
+_Views a job's header & SUMMARY_
+* not implemented yet
+
+#### `+job/sumset <#>/<set>=<value>`:
+_Changes a job SUMMARY setting_
+* not implemented yet
+
+#### `+job/tag <#>`:
+_Tags a job for you_
+* not implemented yet
+
+#### `+job/tag <#>=<player>`:
+_Tags a job for <player>_
+* not implemented yet
+
+#### `+job/trans <#>=<bucket>`:
+_Transfer (or undelete) a job_
+* not implemented yet
+
+#### `+job/unlock <#>`:
+_Unlocks a job_
+* not implemented yet
+
+#### `+job/untag <#>`:
+_Untags a job_
+* not implemented yet
+
+#### `+job/untag <#>=<player list>`:
+_Untags a job for <player list>_
+* not implemented yet
+
+#### `+job/who <player>`:
+_Lists jobs assigned to player_
+* not implemented yet
 
 #### Message
 A Message is exactly that - an evennia [Msg](https://github.com/evennia/evennia/wiki/Communications#msg) object.
