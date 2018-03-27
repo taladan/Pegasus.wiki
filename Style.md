@@ -18,14 +18,17 @@ to simplify and unify the interface and the experience of the game.
     (https://www.python.org/dev/peps/pep-0008/)
 
 * Structure conventions:
-    1. Each logical object type in the game should have its own class
-    2. Objects should clearly define the parameters of their input and output
-    3. Command classes should conform to a standardized return structure for internal methods, typically in a format:
-        - `ret = {"attribute1": value, "attribute2":value, ..., "caller": self.caller, "stat": exit_status "msg": msg,}`
-            - attributes are optional values to pass to certain methods
-            - caller will usually be self.caller, but if other players are to be notified, this can be modified to a tuple for immutability or a list for mutability
-            - stat is the prefix (error, success, info, test) to attach to a return message
-            - msg is the message body itself and can be of either string type or a constructed type like a table.
+    - Each logical object type in the game should have its own class
+    - Objects should clearly define the parameters of their input and output
+    - Command classes should conform to a standardized return structure for internal methods, typically in a format
+ ```
+ ret = {"attribute1": value, "attribute2":value, ..., "caller": self.caller, "stat": exit_status "msg": msg,}
+ ```
+In the example above:    
+* attributes are optional values to pass to certain methods
+* caller will usually be self.caller, but if other players are to be notified, this can be modified to a tuple for immutability or a list for mutability
+* stat is the prefix (error, success, info, test) to attach to a return message
+* msg is the message body itself and can be of either string type or a constructed type like a table.
 
 ##### Command Style Guide
 
