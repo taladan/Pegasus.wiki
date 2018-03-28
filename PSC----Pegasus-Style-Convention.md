@@ -1,6 +1,13 @@
-Pegasus Style Convention
-=================
 ###### _(PSC)_
+
+From PEP257:
+##### _"A universal convention supplies all of maintainability, clarity, consistency, and a foundation for good programming habits too. What it doesn't do is insist that you follow it against your will. That's Python!"_
+[//]: # (TODO: Fix this so it displays with a 50% text and possibly centered)
+<div>
+  <span style="font-size:25%">
+    Tim Peters on comp.lang.python, 2001-06-16
+  </span>
+</div>
 
 In the years that I've worked online and with computers, one thing
 that has been very evident is the use and necessity of guidelines to
