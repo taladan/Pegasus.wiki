@@ -1,6 +1,7 @@
 Pegasus Style Convention
 =================
-_(PSC)_
+###### _(PSC)_
+
 In the years that I've worked online and with computers, one thing
 that has been very evident is the use and necessity of guidelines to
 standardize functionality across systems, platforms, etc.  Even forums
