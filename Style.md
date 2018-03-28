@@ -13,14 +13,32 @@ closed - that feels sort of right because we should always be striving
 to simplify and unify the interface and the experience of the game.
 
 ### Necessary meta-functionality:
-##### Coding Style Guide
-* Code should follow the PEP 8 style guide:
-    (https://www.python.org/dev/peps/pep-0008/)
+#### Coding Style Guide
+_Code should follow the PEP 8 style guide: (https://www.python.org/dev/peps/pep-0008/)_
+- Line wrap is 99
+- Function names are to be all lowercase and words separated by an underscore (`def function_name()`)
+- Variables are all lowercase and words are separated by an underscore (`self.my_variable = "baz"`)
+- Class names start with an uppercase letter and use camelCase. (`class MyCmdClass(object):`)
+- When using strings, always use double quotes (`myvar = "Some string"`)
+- All iterables must have a trailing comma (`mylist = ["A", "B", "C", "D",]
+- Readability linebreaks come before binary operators in a declaration:
+    ```
+    myvar = some_function(var1 + var2
+                         + var3 + var4
+                         + var5 + var6
+                         )
+    ```
+- Use of whitespace for logical separation is encouraged as needed
 
-* Structure conventions:
-    - Each logical object type in the game should have its own class
-    - Objects should clearly define the parameters of their input and output
-    - Command classes should conform to a standardized return structure for internal methods, typically in a format
+##### File Structure conventions:
+- Each system should have its own directory under `gamedir/world/`
+- The base directory of each system will have at least a blank `__init__.py` file
+- All system base class files live in the root directory of the system it belongs to
+- Every system base class will have its own module (i.e. `job.py', 'bucket.py')
+- Every system will have a main systemCMD file (Functionality can be broken up as logic dictates, but the commands live in the base directory)
+- Each logical object type in the game should have its own class (a Melee weapon is a base class, a Bucket for jobs is a base class, etc.)
+- Objects should clearly define the parameters of their input and output in the class docstrings
+- Command classes should conform to a standardized return structure for internal methods where applicable, typically in a format:
  ```
  ret = {"attribute1": value, "attribute2":value, ..., "caller": self.caller, "stat": exit_status "msg": msg,}
  ```
@@ -30,14 +48,13 @@ In the example above:
 * stat is the prefix (error, success, info, test) to attach to a return message
 * msg is the message body itself and can be of either string type or a constructed type like a table.
 
-##### Command Style Guide
+#### Command Style Guide
 
-##### Help format Guide
-* Help should follow the PEP257 style guide:
-   (https://www.python.org/dev/peps/pep-0257/)
+#### Help format Guide
+_Help should follow the PEP257 style guide: (https://www.python.org/dev/peps/pep-0257/)_
 
-##### Colorization Guide
+#### Colorization Guide
 * Users should be able to simply modify the skins of the built in system to conform to their own specifications
 
-##### Interface Guide
+#### Interface Guide
 * Standardized interface rules for customizing/displaying front-facing information to the users

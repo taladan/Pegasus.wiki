@@ -24,22 +24,28 @@ think of Envelopes.  Jobs is broken down into three objects.
 A bucket holds jobs focused on a central topic or category.  I could have called this Topics, but as an homage to AnomalyJobs, I'm retaining the 
 wording of Bucket.  Buckets are a type of Channel. Buckets may hold many jobs.
 
-In the output of the +buckets command, you will see that buckets have:
-* Bucket - A single, unique name for the bucket. Anything over 12 characters will be truncated in the display.
-  
-* Description - This gives a description of the bucket.  This is a string of no more than 45 characters.
+Bucket objects have the following attributes:
 
-* Jobs - The total number of jobs on that specific bucket.
-
-* PCT - This is the percentage complete of jobs that have passed into each bucket
-
-* C - This is the board that jobs will be posted to when they are completed.\*
-
-* A - This is the board that jobs will be posted to when they are approved.\*
-
-* D - This is the board that jobs will be posted to when they are denied.\*
-
-_(* - This is only applicable if you have a bbsys on your server.)_
+    approval_board - (int) BBoard to post approved jobs
+    completion_board - (int) BBoard to post completed jobs
+    createdby - (tuple of strings) Creator of job
+    denial_board - (int) BBoard to post denied jobs
+    due_timeout - (int) Number of days until job times out
+    group - (string) the group/faction that has access to this job system
+    locked - (bool) Buckets that are locked can only be posted to by the system
+    num_completed_jobs - (int) Total jobs in bucket that have been completed
+    num_approved_jobs -  (int) Total jobs in bucket that have been approved
+    num_denied_jobs - (int) Total jobs in bucket that have been denied
+    num_of_jobs - (method) Total current jobs on bucket
+    resolution_time - (method) Average resolution time for bucket
+    per_player_actions - (dict) Actions a player has access to on a bucket
+    percent_approve - (float) Percentage of jobs approved that go through the bucket
+    percent_complete - (float) Percentage of jobs completed that go through the bucket
+    percent_deny - (float) Percentage of jobs denited that go through the bucket
+    total_jobs - (method) Total number of jobs on the bucket
+    valid_actions - (tuple) Actions available to the bucket
+    valid_settings - (tuple) settings availabe to the bucket
+    default_notification - Message sent to recievers when a job is posted to a bucket.
 
 ##### Commands
 * `+bucket(s)` - displays a list of buckets available to the user
