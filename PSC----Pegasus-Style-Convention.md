@@ -44,7 +44,7 @@ _Code should follow the PEP 8 style guide: (https://www.python.org/dev/peps/pep-
 - The base directory of each system will have at least a blank `__init__.py` file
 - All system base class files live in the root directory of the system it belongs to
 - Every system base class will have its own module (i.e. `job.py', 'bucket.py')
-- Every system will have a main systemCMD file (Functionality can be broken up as logic dictates, but the commands live in the base directory)
+- Every system will have a main CmdSystem file (Functionality can be broken up as logic dictates, but the commands live in the base directory)
 - Each logical object type in the game should have its own class (a Melee weapon is a base class, a Bucket for jobs is a base class, etc.)
 - Objects should clearly define the parameters of their input and output in the class docstrings
 - Command classes should conform to a standardized return structure for internal methods where applicable, typically in a format:
