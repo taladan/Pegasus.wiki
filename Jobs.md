@@ -169,7 +169,7 @@ _Complete a job_
 
 #### `+job/create <bucket>/<title>=<comments>`:
 _Create a job manually_
-* not implemented yet
+Implemented and testing
 
 #### `+job/credits`:
 _Display credit information_
