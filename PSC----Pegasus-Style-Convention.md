@@ -24,10 +24,11 @@ to simplify and unify the interface and the experience of the game.
 ### Necessary meta-functionality:
 #### Coding Style Guide
 _Code should follow the PEP 8 style guide: (https://www.python.org/dev/peps/pep-0008/)_
-- Line wrap is 99
+- Line wrap is either 79 or 99 (Taladan uses 99 due to a wide monitor)
 - Function names are to be all lowercase and words separated by an underscore (`def function_name()`)
 - Variables are all lowercase and words are separated by an underscore (`self.my_variable = "baz"`)
-- Class names start with an uppercase letter and use camelCase. (`class MyCmdClass(object):`)
+- Class names start with an uppercase letter and use camelCase. (`class MyCmdClassHelper(object):`)
+- Command classes begin with `Cmd` (`class CmdJobs(Channel)`)
 - When using strings, always use double quotes (`myvar = "Some string"`)
 - All iterables must have a trailing comma (`mylist = ["A", "B", "C", "D",]
 - Readability linebreaks come before binary operators in a declaration:
@@ -38,32 +39,40 @@ _Code should follow the PEP 8 style guide: (https://www.python.org/dev/peps/pep-
                          )
     ```
 - Use of whitespace for logical separation is encouraged as needed
+- Tests are to be written either during planning or along side code writing (All contributions must have valid and working tests)
 
 ##### File Structure conventions:
 - Each system should have its own directory under `gamedir/world/`
-- The base directory of each system will have at least a blank `__init__.py` file
+- The base directory of each system will have at a blank `__init__.py` file so it can be walked by the python import process
 - All system base class files live in the root directory of the system it belongs to
 - Every system base class will have its own module (i.e. `job.py', 'bucket.py')
-- Every system will have a main CmdSystem file (Functionality can be broken up as logic dictates, but the commands live in the base directory)
+- Every system will have a main CmdSystem file (`class CmdJobs(Channel)`) - Functionality can be broken up as logic dictates, but the commands live in the base directory)
 - Each logical object type in the game should have its own class (a Melee weapon is a base class, a Bucket for jobs is a base class, etc.)
 - Objects should clearly define the parameters of their input and output in the class docstrings
-- Command classes should conform to a standardized return structure for internal methods where applicable, typically in a format:
- ```
- ret = {"attribute1": value, "attribute2":value, ..., "caller": self.caller, "stat": exit_status "msg": msg,}
- ```
-In the example above:    
-* attributes are optional values to pass to certain methods
-* caller will usually be self.caller, but if other players are to be notified, this can be modified to a tuple for immutability or a list for mutability
-* stat is the prefix (error, success, info, test) to attach to a return message
-* msg is the message body itself and can be of either string type or a constructed type like a table.
 
 #### Command Style Guide
+The basic syntax of a text command in the Pegasus project will follow the following syntax:
+
+>`[+]command[/switch] [lhNoun][/lhVerb][=][rhNoun][/rhVerb]`
+><sup>_*Note:*_ anything surrounded by brackets (`[]`) is optional.
+
+Some commands may or may not need the entirety of the syntax, and that's okay, but when you need multiple optionals, that's the syntax to follow.  Listed below are a few real-game examples:
+
+* `+job[s]`
+* `+job/mine`
+* `+bucket/info Taladan`
+* `+bucket/create Code=This is the bucket where all code jobs live.`
+* `+job/create Code/This is a new job=The text of the job goes here`
+* `+job/edit 42/messageId=Oldtext/Newtext`
+
+As you can see, this allows for great flexibility within the code while allowing an actual system for handling switches and multiple arguments.  Get your if/else's ready boys & girls, the ride's going to get fun.
 
 #### Help format Guide
 _Help should follow the PEP257 style guide: (https://www.python.org/dev/peps/pep-0257/)_
 
 #### Colorization Guide
 * Users should be able to simply modify the skins of the built in system to conform to their own specifications
+* Much later down the road, we may look at developing a client for connecting to Evennia so that it can do more than just text and unicode, however that will have its own discussion on style/standards.
 
 #### Interface Guide
 * Standardized interface rules for customizing/displaying front-facing information to the users
