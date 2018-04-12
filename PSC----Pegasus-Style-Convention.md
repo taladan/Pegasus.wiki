@@ -54,6 +54,7 @@ _Code should follow the PEP 8 style guide: (https://www.python.org/dev/peps/pep-
 The basic syntax of a text command in the Pegasus project will follow the following syntax:
 
 >`[+]command[/switch] [lhNoun][/lhVerb][=][rhNoun][/rhVerb]`
+>
 ><sup>_*Note:*_ anything surrounded by brackets (`[]`) is optional.
 
 Some commands may or may not need the entirety of the syntax, and that's okay, but when you need multiple optionals, that's the syntax to follow.  Listed below are a few real-game examples:
