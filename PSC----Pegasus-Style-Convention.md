@@ -13,11 +13,11 @@ In the years that I've worked online and with computers, one thing
 that has been very evident is the use and necessity of guidelines to
 standardize functionality across systems, platforms, etc.  Even forums
 for communications use standardized (or near-standardized) post formatting
-guidelines for readability and useability (the two are different beasts).
+guidelines for readability and usability (the two are different beasts).
 
 With that said, I believe it is vital to make and stick as close to a set
 of guidelines as is possible.  Following that train of thought, I've decided
-to make Useability and Style issue #1.  I doubt this issue will ever be
+to make Usability and Style issue #1.  I doubt this issue will ever be
 closed - that feels sort of right because we should always be striving
 to simplify and unify the interface and the experience of the game.
 
