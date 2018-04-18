@@ -37,36 +37,38 @@ Table of Contents
 
 |System|Priority|What it does|
 |:-----|:------:|-----------:|
-Jobs|1|akin to the functionality of anomaly jobs |Buckets are in, working on jobs
-BBS|1|Handles users to post public/semi-public info for other users to see/comment on
-Mail|2|Allow Users to @mail one another
-Weather|3|Weather systems for zones
-Calendar|3|Handles day/night/month/year cycles
-Game Info|0|Gives general info about the game/players
-Events|2|Allows Users to schedule events/rp/plots
-Faction/Group|3|This will handle orgs.  God help us all
-Notepad|4|Allows Users to keep lists/notes/journals
+[Jobs](#jobs-1)|1|A task management system inspired by Anomaly Jobs
+[BBS](#bbs-1)|1|Handles users to post public or semi-public info for other users to see and comment on
+[Mail](#mail:-2)|2|Allow Users to @mail one another
+[Weather](#weather:-3)|3|Weather systems for zones
+[Calendar](#calendar:-3)3]Handles day, night, month, and year operations
+[Game Info](#game-info:-0)|0|Commands to get general info about the game or players
+[Events](#events:-2)|2|Allow Users to schedule events, rp, or plots
+[Orgs](#orgs:-3)|3|Staff or Player organizations
+[Notepad](#notepad:-4)|4|Allow Users to keep lists, notes, or journals
 
 #####  BASE CHARACTER SYSTEMS: 1
 
 |System|Priority|What it does|
 |:-----|:------:|-----------:|
-Chargen|0|Allow User to generate a character
-Languages|3|Allow Characters to speak in different languages/understand different languages
-Mapping|2|Allow Characters to access map ingame (and website)
-+Sheet|0|Allow Characters to see/use +sheet
-Combat|1|Handles combat functionality for Characters
+[Chargen](#chargen:-0)|0|Allow User to generate a character
+[Languages](#language-system:-3)|3|Allow Characters to speak in different languages/understand different languages
+[Mapping](#mapping-system:-2)|2|Allow Characters to access map ingame (and website)
+[+Sheet](#+sheet-system:-0)|0|Allow Characters to see/use +sheet
+[Combat](#combat-system:-1)|1|Handles combat functionality for Characters
 
 ##### BASE AGMIN (GM) SYSTEMS: 1
 
 |System|Priority|What it does|
 |:-----|:------:|-----------:|
-NPC System|2|Allow Admin (GM's) To create & puppet NPC characters
-+Sheet|0|Allow Admin (GM's) to manipulate sheets
-Combat|1|Handles combat functionality for Admin
-GM Ambience|3|Handle GM info ambience in rooms/objects
+[NPC System](#npc-system:-2)|2|Allow Admin (GM's) To create & puppet NPC characters
+[+Sheet](#admin-+sheet-system:-0)|0|Allow Admin (GM's) to manipulate sheets
+[Combat](#admin-combat-system:-1)|1|Handles combat functionality for Admin
+[GM Ambience](#gm-ambience:-3)|3|Handle GM info ambience in rooms/objects
   
+---
 
+---
 
 # Project Details
 
@@ -406,7 +408,7 @@ Maintain a roster of available NPCs with details of who created the NPC, the plo
 
 
 
-+Sheet System: 0
+Admin +Sheet System: 0
 ----------
 
 ##### Description:
@@ -417,7 +419,7 @@ Allows Admin (GM's) to manipulate sheets of npcs and Characters, viewing them, f
 
 ##### Relevant Links:
 
-Combat System: 1
+Admin Combat System: 1
 ----------
 
 ##### Description:
