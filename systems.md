@@ -90,75 +90,73 @@ Jobs: 1
 
 ##### Commands
 
-The following commands do not yet exist:
-###### Jobs
-```
-+jobs <#>                               : Review job #
+Please note these commands may be changing as we plan & develop.  These are the commands as they exist on Anomaly Jobs.  I've taken out the +job/credits command because they will be credited on the project page in their entirety.
 
-+jobs                                   : List jobs.
-............................................................................
-    /<all|mine|new>                     : List all/yours/new jobs
-    /catchup                            : Clears new jobs
-    /clean                              : Remove non-players from job data
-    /credits                            : Display credit information
-    /list <bucket>                      : List all jobs in <bucket>
-    /overdue                            : List overdue jobs
-    /reports [<report>]                 : Get a report
-    /search <pattern>                   : Search jobs for <pattern>
-    /select <expression>                : List jobs matching <expression>
-    /<sort|date|pri>                    : Lists jobs by bucket/mod/pri
-    /who <player>                       : Lists jobs assigned to player
-    /act <#>                            : Display actions on a job
-    /add <#>=<comments>                 : Add comments to a job
-    /all <#>                            : Displays all comments in a job
-    /approve <#>=<comment>              : Approve a player request
-    /assign <#>=<<player>|none>         : Assign a job to player
-    /checkin <#>                        : Checks in a job
-    /checkout <#>                       : Checks out a job
-    /claim <#>                          : Assign a job to yourself
-    /clone <#>                          : Clones a job
-    /complete <#>=<comment>             : Complete a job
-    /create <bucket>/<title>=<comments> : Create a job manually
-    /deny <#>=<comment>                 : Deny a player request
-    /due <#>=<<date>|none>              : Set job due date
-    /edit <#>/<entry#>=<old>/<new>      : Edits a job
-    /esc <#>=<green|yellow|red>         : Escalate a job's priority
-    /help <#>                           : Display help for a job's bucket
-    /last <#>=<X>                       : List last <X> entries in <#>
-    /lock <#>                           : Locks a job and prevents changes
-    /log <#>                            : Logs a job
-    /mail <#>=<message>                 : Mails opener with <message>
-    /merge <source>=<destination>       : Merge <source> into <destination>
-    /name <#>=<name>                    : Rename a job
-    /publish <#>=<comment>              : Publishes a job or <comment>
-    /query <players>/<title>=<query>    : Sends a query to <players>
-    /set <#>=<status>                   : Set progress status on a job
-    /source <#>=<player list>           : Changes opened-by to <player list>
-    /summary <#>                        : Views a job's header & SUMMARY
-    /sumset <#>/<set>=<value>           : Changes a job SUMMARY setting
-    /tag <#>                            : Tags a job for you
-    /tag <#>=<player>                   : Tags a job for <player>
-    /trans <#>=<bucket>                 : Transfer (or undelete) a job
-    /unlock <#>                         : Unlocks a job
-    /untag <#>                          : Untags a job
-    /untag <#>=<player list>            : Untags a job for <player list>
-    /delete <#>                         : Delete a job (Wiz)
-    /compress                           : Compresses job list (Wiz)
-```
+
+|Syntax|Action|
+|:-----|-----:|
+
+`+job/<all\|mine\|new>`|List all/yours/new jobs
+`+job/<sort\|date\|pri>`|Lists jobs by bucket/mod/pri
+`+job/act <#>`|Display actions on a job
+`+job/add <#>=<comments>`|Add comments to a job
+`+job/all <#>`|Displays all comments in a job
+`+job/approve <#>=<comment>`|Approve a player request
+`+job/assign <#>=<<player\|None>`|Assign a job to player or unassign a job
+`+job/catchup`|Clears new jobs
+`+job/checkin <#>`|Checks in a job
+`+job/checkout <#>`|Checks out a job
+`+job/claim <#>`|Assign a job to yourself
+`+job/clean`|Remove non-players from job data
+`+job/clone <#>`|Clones a job
+`+job/complete <#>=<comment>`|Complete a job
+`+job/compress`|Compresses job list (Wiz)
+`+job/create <bucket>/<title>=<comments>`|Create a job manually
+`+job/delete <#>`|Delete a job (Wiz)
+`+job/deny <#>=<comment>`|Deny a player request
+`+job/due <#>=<<date>|none>`|Set job due date
+`+job/edit <#>/<entry#>=<old>/<new>`|Edits a job
+`+job/esc <#>=<green|yellow|red>`|Escalate a job's priority
+`+job/help <#>`|Display help for a job's bucket
+`+job/last <#>=<X>`|List last <X> entries in <#>
+`+job/list <bucket>`|List all jobs in <bucket>
+`+job/lock <#>`|Locks a job and prevents changes
+`+job/log <#>`|Logs a job
+`+job/mail <#>=<message>`|Mails opener with <message>
+`+job/merge <source>=<destination>`|Merge <source> into <destination>
+`+job/name <#>=<name>`|Rename a job
+`+job/overdue`|List overdue jobs
+`+job/publish <#>=<comment>`|Publishes a job or <comment>
+`+job/query <players>/<title>=<query>`|Sends a query to <players>
+`+job/reports [<report>]`|Get a report
+`+job/search <pattern>`|Search jobs for <pattern>
+`+job/select <expression>`|List jobs matching <expression>
+`+job/set <#>=<status>`|Set progress status on a job
+`+job/source <#>=<player list>`|Changes opened-by to <player list>
+`+job/summary <#>`|Views a job's header & SUMMARY
+`+job/sumset <#>/<set>=<value>`|Changes a job SUMMARY setting
+`+job/tag <#>=<player>`|Tags a job for <player>
+`+job/tag <#>`|Tags a job for you
+`+job/trans <#>=<bucket>`|Transfer (or undelete) a job
+`+job/unlock <#>`|Unlocks a job
+`+job/untag <#>=<player list>`|Untags a job for <player list>
+`+job/untag <#>`|Untags a job
+`+job/who <player>`|Lists jobs assigned to player
+`+jobs <#>`|Review job #
 
 ###### Buckets
 
 The following commands exist (and function!) for buckets:
-```
-+buckets
-    /info <bucket>
-    /monitor <bucket>
-    /create <bucket>=<description>
-    /delete <bucket>
-    /access <player>=<bucket>
-    /check <player>
-    /set <bucket>/<setting>=<value>
-```
+
+|Syntax|Action|
+|:-----|-----:|
+`+bucket/info <bucket>`|Returns info about a particular bucket
+`+bucket/monitor <bucket>`|Toggles monitoring of a bucket for jobs posted
+`+bucket/create <bucket>=<description>`|Create a new bucket
+`+bucket/delete <bucket>`|Delete a bucket<sup>1</sup>
+`+bucket/access <bucket>/<action>=<player>`|Grant a player access to a bucket
+`+bucket/check <player>`|Check which buckets and actions a player has access to
+`+bucket/set <bucket>/<setting>=<value>`|Sets a setting on a bucket.
 
 
 BBS: 1
@@ -183,28 +181,28 @@ The mail system coordinates the sending and recieving of in-game mail.  This is 
 
 ##### Commands
 
-+mail/
+
 |Command|What it does|
 |:------|-----------:|
-abort|Abandon (and delete) current message
-archive|archive mail messages
-bcc|Blind Carbon Copy
-cc|Carbon Copy
-clear|Clear messages for deletion
-delete|Allow Characters to delete their own mail
-edit|change text in message before sending
-expire|Set expiration duration for folders
-folders|Allow Characters to organize mail into folders/categories
-forward|Forward message to another Character
-proof|Proofread draft before sending
-purge|Purge messages marked as Clear
-quote|Quote text of message to reply
-replyall|Reply to all recipients
-reply|Reply to message sender
-retract|Allow Characters to retract sent messages that haven't been read
-safe|Set mail to be safe from expiration
-smtp|smtp integration allows a user to email another user from within the game if the target allows out of game mail
-tag|Tag messages belonging to same/similar category
+`+mail/abort`|Abandon (and delete) current message
+`+mail/archive`|archive mail messages
+`+mail/bcc`|Blind Carbon Copy
+`+mail/cc`|Carbon Copy
+`+mail/clear`|Clear messages for deletion
+`+mail/delete`|Allow Characters to delete their own mail
+`+mail/edit`|change text in message before sending
+`+mail/expire`|Set expiration duration for folders
+`+mail/folders`|Allow Characters to organize mail into folders/categories
+`+mail/forward`|Forward message to another Character
+`+mail/proof`|Proofread draft before sending
+`+mail/purge`|Purge messages marked as Clear
+`+mail/quote`|Quote text of message to reply
+`+mail/replyall`|Reply to all recipients
+`+mail/reply`|Reply to message sender
+`+mail/retract`|Allow Characters to retract sent messages that haven't been read
+`+mail/safe`|Set mail to be safe from expiration
+`+mail/smtp`|smtp integration allows a user to email another user from within the game if the target allows out of game mail
+`+mail/tag`|Tag messages belonging to same/similar category
 
 ##### Relevant Links
 
