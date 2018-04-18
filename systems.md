@@ -96,53 +96,53 @@ Please note these commands may be changing as we plan & develop.  These are the 
 |Syntax|Action|
 |:-----|-----:|
 
-<code>+job/<all &#124; mine &#124; new><\code>|List all/yours/new jobs
-<code>+job/<sort &#124; date &#124; pri><\code>|Lists jobs by bucket/mod/pri
-<code>+job/act <#><\code>|Display actions on a job
-<code>+job/add <#>=<comments><\code>|Add comments to a job
-<code>+job/all <#><\code>|Displays all comments in a job
-<code>+job/approve <#>=<comment><\code>|Approve a player request
-<code>+job/assign <#>=<<player &#124; None><\code>|Assign a job to player or unassign a job
-<code>+job/catchup<\code>|Clears new jobs
-<code>+job/checkin <#><\code>|Checks in a job
-<code>+job/checkout <#><\code>|Checks out a job
-<code>+job/claim <#><\code>|Assign a job to yourself
-<code>+job/clean<\code>|Remove non-players from job data
-<code>+job/clone <#><\code>|Clones a job
-<code>+job/complete <#>=<comment><\code>|Complete a job
-<code>+job/compress<\code>|Compresses job list (Wiz)
-<code>+job/create <bucket>/<title>=<comments><\code>|Create a job manually
-<code>+job/delete <#><\code>|Delete a job (Wiz)
-<code>+job/deny <#>=<comment><\code>|Deny a player request
-<code>+job/due <#>=<<date>|none><\code>|Set job due date
-<code>+job/edit <#>/<entry#>=<old>/<new><\code>|Edits a job
-<code>+job/esc <#>=<green &#124 ;yellow &#124; red><\code>|Escalate a job's priority
-<code>+job/help <#><\code>|Display help for a job's bucket
-<code>+job/last <#>=<X><\code>|List last <X> entries in <#>
-<code>+job/list <bucket><\code>|List all jobs in <bucket>
-<code>+job/lock <#><\code>|Locks a job and prevents changes
-<code>+job/log <#><\code>|Logs a job
-<code>+job/mail <#>=<message><\code>|Mails opener with <message>
-<code>+job/merge <source>=<destination><\code>|Merge <source> into <destination>
-<code>+job/name <#>=<name><\code>|Rename a job
-<code>+job/overdue<\code>|List overdue jobs
-<code>+job/publish <#>=<comment><\code>|Publishes a job or <comment>
-<code>+job/query <players>/<title>=<query><\code>|Sends a query to <players>
-<code>+job/reports [<report>]<\code>|Get a report
-<code>+job/search <pattern><\code>|Search jobs for <pattern>
-<code>+job/select <expression><\code>|List jobs matching <expression>
-<code>+job/set <#>=<status><\code>|Set progress status on a job
-<code>+job/source <#>=<player list><\code>|Changes opened-by to <player list>
-<code>+job/summary <#><\code>|Views a job's header & SUMMARY
-<code>+job/sumset <#>/<set>=<value><\code>|Changes a job SUMMARY setting
-<code>+job/tag <#>=<player><\code>|Tags a job for <player>
-<code>+job/tag <#><\code>|Tags a job for you
-<code>+job/trans <#>=<bucket><\code>|Transfer (or undelete) a job
-<code>+job/unlock <#><\code>|Unlocks a job
-<code>+job/untag <#>=<player list><\code>|Untags a job for <player list>
-<code>+job/untag <#><\code>|Untags a job
-<code>+job/who <player><\code>|Lists jobs assigned to player
-<code>+jobs <#><\code>|Review job #
+<code>+job/<all &#124; mine &#124; new></code>|List all/yours/new jobs
+<code>+job/<sort &#124; date &#124; pri></code>|Lists jobs by bucket/mod/pri
+<code>+job/act <#></code>|Display actions on a job
+<code>+job/add <#>=<comments></code>|Add comments to a job
+<code>+job/all <#></code>|Displays all comments in a job
+<code>+job/approve <#>=<comment></code>|Approve a player request
+<code>+job/assign <#>=<<player &#124; None></code>|Assign a job to player or unassign a job
+<code>+job/catchup</code>|Clears new jobs
+<code>+job/checkin <#></code>|Checks in a job
+<code>+job/checkout <#></code>|Checks out a job
+<code>+job/claim <#></code>|Assign a job to yourself
+<code>+job/clean</code>|Remove non-players from job data
+<code>+job/clone <#></code>|Clones a job
+<code>+job/complete <#>=<comment></code>|Complete a job
+<code>+job/compress</code>|Compresses job list (Wiz)
+<code>+job/create <bucket>/<title>=<comments></code>|Create a job manually
+<code>+job/delete <#></code>|Delete a job (Wiz)
+<code>+job/deny <#>=<comment></code>|Deny a player request
+<code>+job/due <#>=<<date>|none></code>|Set job due date
+<code>+job/edit <#>/<entry#>=<old>/<new></code>|Edits a job
+<code>+job/esc <#>=<green &#124 ;yellow &#124; red></code>|Escalate a job's priority
+<code>+job/help <#></code>|Display help for a job's bucket
+<code>+job/last <#>=<X></code>|List last <X> entries in <#>
+<code>+job/list <bucket></code>|List all jobs in <bucket>
+<code>+job/lock <#></code>|Locks a job and prevents changes
+<code>+job/log <#></code>|Logs a job
+<code>+job/mail <#>=<message></code>|Mails opener with <message>
+<code>+job/merge <source>=<destination></code>|Merge <source> into <destination>
+<code>+job/name <#>=<name></code>|Rename a job
+<code>+job/overdue</code>|List overdue jobs
+<code>+job/publish <#>=<comment></code>|Publishes a job or <comment>
+<code>+job/query <players>/<title>=<query></code>|Sends a query to <players>
+<code>+job/reports [<report>]</code>|Get a report
+<code>+job/search <pattern></code>|Search jobs for <pattern>
+<code>+job/select <expression></code>|List jobs matching <expression>
+<code>+job/set <#>=<status></code>|Set progress status on a job
+<code>+job/source <#>=<player list></code>|Changes opened-by to <player list>
+<code>+job/summary <#></code>|Views a job's header & SUMMARY
+<code>+job/sumset <#>/<set>=<value></code>|Changes a job SUMMARY setting
+<code>+job/tag <#>=<player></code>|Tags a job for <player>
+<code>+job/tag <#></code>|Tags a job for you
+<code>+job/trans <#>=<bucket></code>|Transfer (or undelete) a job
+<code>+job/unlock <#></code>|Unlocks a job
+<code>+job/untag <#>=<player list></code>|Untags a job for <player list>
+<code>+job/untag <#></code>|Untags a job
+<code>+job/who <player></code>|Lists jobs assigned to player
+<code>+jobs <#></code>|Review job #
 
 ###### Buckets
 
