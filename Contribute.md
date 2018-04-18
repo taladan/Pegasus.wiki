@@ -104,7 +104,7 @@ You folks have been looking for a way to contribute, now you know how.
 
 ### Okay, where does money come into it?
 
-It doesn't, actually.  Unless you want to donate your cash to help me personally then you can always come hang out with me on twitch and chat.  If you really want to give me cash to help me out, I'll gladly take any and all donations, but those go through my Twitch stream.  If you don't want to have to deal with money, that's fine to.  Come hang out on the twitch channel and help me grow my viewership so maybe I can make a little money -- right now I've got a 2 monitor set up and my Acer X213H has gotten to where it doesn't want to wake up so I usually fight with it for 10 or 15 minutes every morning to get it going....could use a couple of bucks to pay for gas.  I'd rather make money off of viewers than contributors ^2
+It doesn't, actually.  Unless you want to donate your cash to help me personally then you can always come hang out with me on twitch and chat.  If you really want to give me cash to help me out, I'll gladly take any and all donations, but those go through my Twitch stream.  If you don't want to have to deal with money, that's fine too.  Come hang out on the twitch channel and help me grow my viewership so maybe I can make a little money -- right now I've got a 2 monitor set up and my Acer X213H has gotten to where it doesn't want to wake up so I usually fight with it for 10 or 15 minutes every morning to get it going....could use a couple of bucks to pay for gas.  I'd rather make money off of viewers than contributors ^2
 
 ### What if I don't want to contribute art or music or interpretive dance on the ramifications of the true existence of the Pegasus Project??
 
