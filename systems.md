@@ -95,7 +95,6 @@ Please note these commands may be changing as we plan & develop.  These are the 
 
 |Syntax|Action|
 |:-----|-----:|
-
 <code>+job/<all &#124; mine &#124; new></code>|List all/yours/new jobs
 <code>+job/<sort &#124; date &#124; pri></code>|Lists jobs by bucket/mod/pri
 <code>+job/act <#></code>|Display actions on a job
@@ -114,7 +113,7 @@ Please note these commands may be changing as we plan & develop.  These are the 
 <code>+job/create <bucket>/<title>=<comments></code>|Create a job manually
 <code>+job/delete <#></code>|Delete a job (Wiz)
 <code>+job/deny <#>=<comment></code>|Deny a player request
-<code>+job/due <#>=<<date>|none></code>|Set job due date
+<code>+job/due <#>=<<date> &#124 none></code>|Set job due date
 <code>+job/edit <#>/<entry#>=<old>/<new></code>|Edits a job
 <code>+job/esc <#>=<green &#124 ;yellow &#124; red></code>|Escalate a job's priority
 <code>+job/help <#></code>|Display help for a job's bucket
