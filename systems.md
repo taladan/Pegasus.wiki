@@ -1,4 +1,5 @@
 # Systems
+---
 
 The Pegasus Project plays host to many different tools available for the every day MU* administrator.  Currently we are working on implementing the following systems, and more will be added as we go.  Keep a close watch on this page!
 
@@ -68,6 +69,8 @@ GM Ambience|3|Handle GM info ambience in rooms/objects
 
 
 # Project Details
+
+---
 
 BASE OOC SYSTEMS  0
 ===
