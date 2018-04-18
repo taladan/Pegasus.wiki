@@ -83,7 +83,7 @@ No worries.  I got you.  Say it with me: World Wide Web.  That's right, a term f
 
 >##### This is where you come in.
 
-Pegasus, before it's said and done, is going to need people who are a lot smarter than I am to do things like: Make a pretty wiki, design logos, start talking about web design and layouts, moderating comments, setting up the CSS on this subreddit...there are all sorts of ways you can contribute.
+Pegasus, before it's said and done, is going to need people who are a lot smarter than I am to do things like: Make a pretty wiki, design logos, start talking about web design and layouts, moderating comments, setting up the CSS on the sub-reddit...there are all sorts of ways you can contribute.
 
 Also, those that contribute will get first crack at beta testing, as well as credits within the project...
 
@@ -97,7 +97,7 @@ See?  That's another thing you guys can help with.  I hate facebook, and I can b
 
 If you're a lawyer that loves open source and is looking for a way to contribute, why not start a discussion about copyright stuff?  Or all that legal mess I have no time to research?
 
-If you're an artist and just love everything pegasus, let's get a gallery of Pegasus Project art going over on DeviantArt that the people of the project can use for webpages and whatnot!
+If you're an artist and just love everything pegasus, let's get a gallery of Pegasus Project art going over on DeviantArt that the people of the project can use for web pages and whatnot!
 
 You folks have been looking for a way to contribute, now you know how.
 
