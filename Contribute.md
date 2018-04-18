@@ -164,6 +164,7 @@ Links
 ---
 
 <br>
-><sup>1</sup> - If this is the kind of thing you're interested in though you'll need to shoot me an Email with your personal info (that I will keep on a SHA256 encrypted virtual machine).
 
+><sup>1</sup> - If this is the kind of thing you're interested in though you'll need to shoot me an Email with your personal info (that I will keep on a SHA256 encrypted virtual machine).
+>
 ><sup>2</sup> - moral upbringing being what it is, I get squeemish asking people for money, especially people that are already helping me out in so many other ways...just comes off as tele-vangelist-y...but a guy's gotta eat, right? I really am an out of work stay at home dad who should be on disability but is too stuborn to...so if you really want to help out with cash, know you'll have my eternal gratitude.  And my wife & kids'. XD
