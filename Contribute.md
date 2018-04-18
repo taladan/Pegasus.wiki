@@ -89,7 +89,7 @@ Also, those that contribute will get first crack at beta testing, as well as cre
 
 > _*"Hey, that'll look pretty good on my resume..."*_
 
-That's right.  And as project maintainer, I will back up your contribution if you need me to.^1
+That's right.  And as project maintainer, I will back up your contribution if you need me to.<sup>1</sup>
 
 As well as shout-outs on twitch and twitter, membership on the #Pegasus-project Discord server (with as many neat doodah's and whiz-bangs you kids like to play with these days as we can figure out how to put on there).  You want to increase your social media presence?  Let's get a twitter train going around this place.
 
@@ -104,7 +104,7 @@ You folks have been looking for a way to contribute, now you know how.
 
 ### Okay, where does money come into it?
 
-It doesn't, actually.  Unless you want to donate your cash to help me personally then you can always come hang out with me on twitch and chat.  If you really want to give me cash to help me out, I'll gladly take any and all donations, but those go through my Twitch stream.  If you don't want to have to deal with money, that's fine too.  Come hang out on the twitch channel and help me grow my viewership so maybe I can make a little money -- right now I've got a 2 monitor set up and my Acer X213H has gotten to where it doesn't want to wake up so I usually fight with it for 10 or 15 minutes every morning to get it going....could use a couple of bucks to pay for gas.  I'd rather make money off of viewers than contributors ^2
+It doesn't, actually.  Unless you want to donate your cash to help me personally then you can always come hang out with me on twitch and chat.  If you really want to give me cash to help me out, I'll gladly take any and all donations, but those go through my Twitch stream.  If you don't want to have to deal with money, that's fine too.  Come hang out on the twitch channel and help me grow my viewership so maybe I can make a little money -- right now I've got a 2 monitor set up and my Acer X213H has gotten to where it doesn't want to wake up so I usually fight with it for 10 or 15 minutes every morning to get it going....could use a couple of bucks to pay for gas.  I'd rather make money off of viewers than contributors <sup>2</sup>
 
 ### What if I don't want to contribute art or music or interpretive dance on the ramifications of the true existence of the Pegasus Project??
 
@@ -164,6 +164,6 @@ Links
 ---
 
 <br>
->^1 - If this is the kind of thing you're interested in though you'll need to shoot me an Email with your personal info (that I will keep on a SHA256 encrypted virtual machine).
+><sup>1</sup> - If this is the kind of thing you're interested in though you'll need to shoot me an Email with your personal info (that I will keep on a SHA256 encrypted virtual machine).
 >
->^2 - moral upbringing being what it is, I get squeemish asking people for money, especially people that are already helping me out in so many other ways...just comes off as tele-vangelist-y...but a guy's gotta eat, right? I really am an out of work stay at home dad who should be on disability but is too stuborn to...so if you really want to help out with cash, know you'll have my eternal gratitude.  And my wife & kids'. XD
+><sup>2</sup> - moral upbringing being what it is, I get squeemish asking people for money, especially people that are already helping me out in so many other ways...just comes off as tele-vangelist-y...but a guy's gotta eat, right? I really am an out of work stay at home dad who should be on disability but is too stuborn to...so if you really want to help out with cash, know you'll have my eternal gratitude.  And my wife & kids'. XD
