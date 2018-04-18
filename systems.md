@@ -148,7 +148,7 @@ Please note these commands may be changing as we plan & develop.  These are the 
 <code>+job/who <player></code>|Lists jobs assigned to player
 <code>+jobs #</code>|Review job #
 
-_[TOC](#table-of-contents)_
+<sup>_[TOC](#table-of-contents)_<\sup>
 
 ###### Buckets
 
@@ -167,7 +167,7 @@ The following commands exist (and function!) for buckets:
 <sup>1</sup - Note that a bucket may not be deleted while it still has jobs on it. Deleting a bucket is irreversable.
 
 
-_[TOC](#table-of-contents)_
+<sup>_[TOC](#table-of-contents)_<\sup>
 
 
 BBS: 1
@@ -184,7 +184,7 @@ The Bulletin Board System operates as a static forum that allows group discussio
 
 
 
-_[TOC](#table-of-contents)_
+<sup>_[TOC](#table-of-contents)_<\sup>
 
 Mail: 2
 ----------
@@ -224,7 +224,7 @@ The mail system coordinates the sending and recieving of in-game mail.  This is 
 
 
 
-_[TOC](#table-of-contents)_
+<sup>_[TOC](#table-of-contents)_<\sup>
 
 Weather: 3
 ----------
@@ -238,7 +238,7 @@ Handle weather emits, storing a bank of appropriate emits configured by zone - t
 ##### Relevant Links:
 
 
-_[TOC](#table-of-contents)_
+<sup>_[TOC](#table-of-contents)_<\sup>
 
 Calendar: 3
 ----------
@@ -252,7 +252,7 @@ Handle the passage of time, day/night cycle, as well as the seasonal cycle.  Sho
 ##### Relevant Links:
 
 
-_[TOC](#table-of-contents)_
+<sup>_[TOC](#table-of-contents)_<\sup>
 
 Game Info: 0
 ----------
@@ -276,7 +276,7 @@ This system handles allowing Users to query the game, staff and other Users for 
 
 
 
-_[TOC](#table-of-contents)_
+<sup>_[TOC](#table-of-contents)_<\sup>
 
 Events: 2
 ----------
@@ -318,7 +318,7 @@ unconf # = name|This command lets you send someone back to the waitlist
 
 
 
-_[TOC](#table-of-contents)_
+<sup>_[TOC](#table-of-contents)_<\sup>
 
 
 Orgs: 3
@@ -334,7 +334,7 @@ Player or Staff run organizations.  Each organization will get a Bulletin Board,
 
 
 
-_[TOC](#table-of-contents)_
+<sup>_[TOC](#table-of-contents)_<\sup>
 
 Notepad: 4
 ----------
@@ -348,7 +348,7 @@ A notepad system for Users to be able to keep track of notes, lists, etc
 ##### Relevant Links:
 
 
-_[TOC](#table-of-contents)_
+<sup>_[TOC](#table-of-contents)_<\sup>
 
 
 ## BASE CHARACTER SYSTEMS  2
@@ -358,7 +358,7 @@ _[TOC](#table-of-contents)_
 These systems handle the Character level information including all IC stating information, combat resolution character generation, setting, handling and display of sheet information as well as RP commands to enhance the roleplay experience.
 
 
-_[TOC](#table-of-contents)_
+<sup>_[TOC](#table-of-contents)_<\sup>
 
 Chargen: 0
 ----------
@@ -372,7 +372,7 @@ Handle the creation and recording of each Character object within the game.  Thi
 ##### Relevant Links:
 
 
-_[TOC](#table-of-contents)_
+<sup>_[TOC](#table-of-contents)_<\sup>
 
 Language System: 3
 ----------
@@ -390,7 +390,7 @@ Blind capable: (Ex: Taladan says a lengthy sentence in Elvish, Taladan says some
 Lang system for evennia -  https://tinyurl.com/y6uwmnhl
 
 
-_[TOC](#table-of-contents)_
+<sup>_[TOC](#table-of-contents)_<\sup>
 
 
 Mapping System: 2
@@ -405,7 +405,7 @@ Allows Characters/Users to display any pertinent mapping info that is available 
 ##### Relevant Links:
 
 
-_[TOC](#table-of-contents)_
+<sup>_[TOC](#table-of-contents)_<\sup>
 
 +Sheet System: 0
 ----------
@@ -419,7 +419,7 @@ Displays Character information to the User so they may track Character progress 
 ##### Relevant Links:
 
 
-_[TOC](#table-of-contents)_
+<sup>_[TOC](#table-of-contents)_<\sup>
 
 Combat System: 1
 ----------
@@ -433,7 +433,7 @@ Handles combat resolution (fighting/spellcasting/healing/etc) as well as informa
 ##### Relevant Links:
 
 
-_[TOC](#table-of-contents)_
+<sup>_[TOC](#table-of-contents)_<\sup>
 
 ## BASE AGMIN (GM) SYSTEMS 
 
@@ -442,7 +442,7 @@ _[TOC](#table-of-contents)_
 These systems handle administrative commands as they 1 pertain to managing RP scenes, character needs, plot running.
 
 
-_[TOC](#table-of-contents)_
+<sup>_[TOC](#table-of-contents)_<\sup>
 
 NPC System: 2
 ----------
@@ -459,7 +459,7 @@ Maintain a roster of available NPCs with details of who created the NPC, the plo
 
 
 
-_[TOC](#table-of-contents)_
+<sup>_[TOC](#table-of-contents)_<\sup>
 
 
 Admin +Sheet System: 0
@@ -474,7 +474,7 @@ Allows Admin (GM's) to manipulate sheets of npcs and Characters, viewing them, f
 ##### Relevant Links:
 
 
-_[TOC](#table-of-contents)_
+<sup>_[TOC](#table-of-contents)_<\sup>
 
 Admin Combat System: 1
 ----------
@@ -492,7 +492,7 @@ A system of aggregating groups of npcs/monsters to use in a RP scene/plot.  Insp
 
 
 
-_[TOC](#table-of-contents)_
+<sup>_[TOC](#table-of-contents)_<\sup>
 
 GM Ambience: 3
 ----------
@@ -506,7 +506,7 @@ GM Ambience: 3
 ##### Relevant Links:
 
 
-_[TOC](#table-of-contents)_
+<sup>_[TOC](#table-of-contents)_<\sup>
 
 ________________________________________________________________________________
 ________________________________________________________________________________
@@ -535,5 +535,5 @@ NPC's spread public rumors, org npcs and players in orgs can spread rumors withi
 ##### Lore system
 Maybe similar to rumors but for more esoteric world lore.  Could have different levels of lore that need to be unlocked before the higher levels can be accessed.  Tiered.
 
-_[TOC](#table-of-contents)_
+<sup>_[TOC](#table-of-contents)_<\sup>
 
