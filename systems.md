@@ -96,13 +96,13 @@ Please note these commands may be changing as we plan & develop.  These are the 
 |Syntax|Action|
 |:-----|-----:|
 
-`+job/<all\|mine\|new>`|List all/yours/new jobs
-`+job/<sort\|date\|pri>`|Lists jobs by bucket/mod/pri
+`+job/<all#124;mine#124;new>`|List all/yours/new jobs
+`+job/<sort#124;date#124;pri>`|Lists jobs by bucket/mod/pri
 `+job/act <#>`|Display actions on a job
 `+job/add <#>=<comments>`|Add comments to a job
 `+job/all <#>`|Displays all comments in a job
 `+job/approve <#>=<comment>`|Approve a player request
-`+job/assign <#>=<<player\|None>`|Assign a job to player or unassign a job
+`+job/assign <#>=<<player#124;None>`|Assign a job to player or unassign a job
 `+job/catchup`|Clears new jobs
 `+job/checkin <#>`|Checks in a job
 `+job/checkout <#>`|Checks out a job
@@ -116,7 +116,7 @@ Please note these commands may be changing as we plan & develop.  These are the 
 `+job/deny <#>=<comment>`|Deny a player request
 `+job/due <#>=<<date>|none>`|Set job due date
 `+job/edit <#>/<entry#>=<old>/<new>`|Edits a job
-`+job/esc <#>=<green|yellow|red>`|Escalate a job's priority
+`+job/esc <#>=<green#124;yellow124;red>`|Escalate a job's priority
 `+job/help <#>`|Display help for a job's bucket
 `+job/last <#>=<X>`|List last <X> entries in <#>
 `+job/list <bucket>`|List all jobs in <bucket>
