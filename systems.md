@@ -158,6 +158,7 @@ The following commands exist (and function!) for buckets:
 `+bucket/check <player>`|Check which buckets and actions a player has access to
 `+bucket/set <bucket>/<setting>=<value>`|Sets a setting on a bucket.
 
+<sup>1</sup - Note that a bucket may not be deleted while it still has jobs on it. Deleting a bucket is irreversable.
 
 BBS: 1
 ----------
