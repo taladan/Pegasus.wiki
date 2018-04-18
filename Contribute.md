@@ -121,7 +121,7 @@ Links
 -----
 
 
-# Evennia Links
+### Evennia Links
 
 - [Evennia.com](http://evennia.com)
 - [Evennia documentation](https://github.com/evennia/evennia/wiki)
