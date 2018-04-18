@@ -110,7 +110,7 @@ It doesn't, actually.  Unless you want to donate your cash to help me personally
 
 The come hang out.  We have a [discord](https://discord.gg/Aw44Fh), an [irc](irc://chat.freenode.net/channel?#pegasus-project), a [github](https://github.com/taladan/Pegasus), my [twitch channel](https://twitch.tv/taladan), [twitter](https://twitter.com/taladan)...there's plenty of stuff you can do...hell, just keeping me company when I'm around is nice! So...you have no excuse to not contribute at least some of your time, good will and desire for us to succeed.  Unless you just don't like big bald fat bearded dudes...then I could see, you may have an excuse.  But like my mom always told me:
 
->**_"Son, an excuse is just that, an excuse, not a reason.  Now get off your ass and go clean your room."_*  _-- Mom_
+>**_"Son, an excuse is just that, an excuse, not a reason.  Now get off your ass and go clean your room."_**  _-- Mom_
 
 I thank you for your time and I look forward to seeing you around.
 
