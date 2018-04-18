@@ -96,7 +96,7 @@ Please note these commands may be changing as we plan & develop.  These are the 
 |Syntax|Action|
 |:-----|-----:|
 
-`+job/<all&#124;mine&#124;new>`|List all/yours/new jobs
+`+job/<all &#124; mine &#124; new>`|List all/yours/new jobs
 `+job/<sort&#124;date&#124;pri>`|Lists jobs by bucket/mod/pri
 `+job/act <#>`|Display actions on a job
 `+job/add <#>=<comments>`|Add comments to a job
