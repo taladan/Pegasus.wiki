@@ -98,9 +98,9 @@ Please note these commands may be changing as we plan & develop.  These are the 
 <code>+job/<all &#124; mine &#124; new></code>|List all/yours/new jobs
 <code>+job/<sort &#124; date &#124; pri></code>|Lists jobs by bucket/mod/pri
 <code>+job/act <#></code>|Display actions on a job
-<code>+job/add <#>=<comments></code>|Add comments to a job
+<code>+job/add <#>=comment</code>|Add comments to a job
 <code>+job/all <#></code>|Displays all comments in a job
-<code>+job/approve <#>=<comment></code>|Approve a player request
+<code>+job/approve <#>=comment</code>|Approve a player request
 <code>+job/assign <#>=<<player &#124; None></code>|Assign a job to player or unassign a job
 <code>+job/catchup</code>|Clears new jobs
 <code>+job/checkin <#></code>|Checks in a job
@@ -108,11 +108,11 @@ Please note these commands may be changing as we plan & develop.  These are the 
 <code>+job/claim <#></code>|Assign a job to yourself
 <code>+job/clean</code>|Remove non-players from job data
 <code>+job/clone <#></code>|Clones a job
-<code>+job/complete <#>=<comment></code>|Complete a job
+<code>+job/complete <#>=comment</code>|Complete a job
 <code>+job/compress</code>|Compresses job list (Wiz)
-<code>+job/create <bucket>/<title>=<comments></code>|Create a job manually
+<code>+job/create <bucket>/<title>=comment</code>|Create a job manually
 <code>+job/delete <#></code>|Delete a job (Wiz)
-<code>+job/deny <#>=<comment></code>|Deny a player request
+<code>+job/deny <#>=comment</code>|Deny a player request
 <code>+job/due <#>=<<date> &#124 none></code>|Set job due date
 <code>+job/edit <#>/<entry#>=<old>/<new></code>|Edits a job
 <code>+job/esc <#>=<green &#124 ;yellow &#124; red></code>|Escalate a job's priority
@@ -125,7 +125,7 @@ Please note these commands may be changing as we plan & develop.  These are the 
 <code>+job/merge <source>=<destination></code>|Merge <source> into <destination>
 <code>+job/name <#>=<name></code>|Rename a job
 <code>+job/overdue</code>|List overdue jobs
-<code>+job/publish <#>=<comment></code>|Publishes a job or <comment>
+<code>+job/publish <#>=comment</code>|Publishes a job or comment
 <code>+job/query <players>/<title>=<query></code>|Sends a query to <players>
 <code>+job/reports [<report>]</code>|Get a report
 <code>+job/search <pattern></code>|Search jobs for <pattern>
