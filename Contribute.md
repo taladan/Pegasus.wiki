@@ -73,3 +73,97 @@ Prelims: Get a github account, star/follow the pegasus project
 8. Read [PEP257](https://www.python.org/dev/peps/pep-0257/)
 9. Read [Pegasus Style Conventions](https://github.com/taladan/Pegasus/wiki/PSC----Pegasus-Style-Convention)
 10. Start looking for problems to solve, or pick a system that interests you and start contributing!
+
+
+---
+
+# Dude, I don't even /like/ python.
+
+No worries.  I got you.  Say it with me: World Wide Web.  That's right, a term from the nineties (kinda like text based games, natch) is going to put this in perspective for you.  Right now, the Pegasus Project is just one dude with a metric pant-load to do and only 24 hours in the day to do it in.
+
+>##### This is where you come in.
+
+Pegasus, before it's said and done, is going to need people who are a lot smarter than I am to do things like: Make a pretty wiki, design logos, start talking about web design and layouts, moderating comments, setting up the CSS on this subreddit...there are all sorts of ways you can contribute.
+
+Also, those that contribute will get first crack at beta testing, as well as credits within the project...
+
+> _*"Hey, that'll look pretty good on my resume..."*_
+
+That's right.  And as project maintainer, I will back up your contribution if you need me to.^1
+
+As well as shout-outs on twitch and twitter, membership on the #Pegasus-project Discord server (with as many neat doodah's and whiz-bangs you kids like to play with these days as we can figure out how to put on there).  You want to increase your social media presence?  Let's get a twitter train going around this place.
+
+See?  That's another thing you guys can help with.  I hate facebook, and I can barely stand having to tweet stuff all the time...so if you're heavy into social media and keeping up with what's going on in who's back yard, get in touch!
+
+If you're a lawyer that loves open source and is looking for a way to contribute, why not start a discussion about copyright stuff?  Or all that legal mess I have no time to research?
+
+If you're an artist and just love everything pegasus, let's get a gallery of Pegasus Project art going over on DeviantArt that the people of the project can use for webpages and whatnot!
+
+You folks have been looking for a way to contribute, now you know how.
+
+
+### Okay, where does money come into it?
+
+It doesn't, actually.  Unless you want to donate your cash to help me personally then you can always come hang out with me on twitch and chat.  If you really want to give me cash to help me out, I'll gladly take any and all donations, but those go through my Twitch stream.  If you don't want to have to deal with money, that's fine to.  Come hang out on the twitch channel and help me grow my viewership so maybe I can make a little money -- right now I've got a 2 monitor set up and my Acer X213H has gotten to where it doesn't want to wake up so I usually fight with it for 10 or 15 minutes every morning to get it going....could use a couple of bucks to pay for gas.  I'd rather make money off of viewers than contributors ^2
+
+### What if I don't want to contribute art or music or interpretive dance on the ramifications of the true existence of the Pegasus Project??
+
+The come hang out.  We have a [discord](https://discord.gg/Aw44Fh), an [irc](irc://chat.freenode.net/channel?#pegasus-project), a [github](https://github.com/taladan/Pegasus), my [twitch channel](https://twitch.tv/taladan), [twitter](https://twitter.com/taladan)...there's plenty of stuff you can do...hell, just keeping me company when I'm around is nice! So...you have no excuse to not contribute at least some of your time, good will and desire for us to succeed.  Unless you just don't like big bald fat bearded dudes...then I could see, you may have an excuse.  But like my mom always told me:
+
+>**_"Son, an excuse is just that, an excuse, not a reason.  Now get off your ass and go clean your room."_*  _-- Mom_
+
+I thank you for your time and I look forward to seeing you around.
+
+--Tal
+
+
+Links
+-----
+
+
+# Evennia Links
+
+- [Evennia.com](http://evennia.com)
+- [Evennia documentation](https://github.com/evennia/evennia/wiki)
+
+### Git links
+
+- [Git Branching Tutorial](https://learngitbranching.js.org/)
+- [Git Cheatsheet](https://www.atlassian.com/dam/jcr:8132028b-024f-4b6b-953e-e68fcce0c5fa/atlassian-git-cheatsheet.pdf)
+- [Git Fork Tutorial](https://blog.scottlowe.org/2015/01/27/using-fork-branch-git-workflow/)
+- [Git Tutorial #0](https://try.github.io/levels/1/challenges/1)
+- [Git Tutorial #1](https://git-scm.com/docs/gittutorial)
+- [Git tutorial #2](https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud)
+
+### Pegasus Specific Links
+
+- [Pegasus Style Conventions](https://github.com/taladan/Pegasus/wiki/PSC----Pegasus-Style-Convention)
+- [Systems](https://github.com/taladan/Pegasus/tree/origin/world)
+
+### Python Links
+
+- [PEP8](https://www.python.org/dev/peps/pep-0008/)
+- [PEP257](https://www.python.org/dev/peps/pep-0257/)
+- [Development Environment](http://docs.python-guide.org/en/latest/dev/env/)
+- [Getting it installed](https://www.ics.uci.edu/~pattis/common/handouts/pythoneclipsejava/python.html)
+
+### Social Media Links
+
+- [Discord](https://discord.gg/Aw44Fh)
+- [Irc](irc://chat.freenode.net/channel?#pegasus-project)
+- [Reddit](https://reddit.com/r/pegasusproject)
+- [Twitch channel](https://twitch.tv/taladan)
+- [Twitter](https://twitter.com/taladan)
+
+### Unit Testing
+
+- [Unit Testing Evennia](https://github.com/evennia/evennia/wiki/Unit-Testing)
+- [Unit Testing](http://docs.python-guide.org/en/latest/writing/tests/)
+
+
+---
+
+<br>
+>^1 - If this is the kind of thing you're interested in though you'll need to shoot me an Email with your personal info (that I will keep on a SHA256 encrypted virtual machine).
+>
+>^2 - moral upbringing being what it is, I get squeemish asking people for money, especially people that are already helping me out in so many other ways...just comes off as tele-vangelist-y...but a guy's gotta eat, right? I really am an out of work stay at home dad who should be on disability but is too stuborn to...so if you really want to help out with cash, know you'll have my eternal gratitude.  And my wife & kids'. XD
