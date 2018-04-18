@@ -41,7 +41,7 @@ Table of Contents
 [BBS](#bbs-1)|1|Handles users to post public or semi-public info for other users to see and comment on
 [Mail](#mail:-2)|2|Allow Users to @mail one another
 [Weather](#weather:-3)|3|Weather systems for zones
-[Calendar](#calendar:-3)3]Handles day, night, month, and year operations
+[Calendar](#calendar:-3)|3|Handles day, night, month, and year operations
 [Game Info](#game-info:-0)|0|Commands to get general info about the game or players
 [Events](#events:-2)|2|Allow Users to schedule events, rp, or plots
 [Orgs](#orgs:-3)|3|Staff or Player organizations
