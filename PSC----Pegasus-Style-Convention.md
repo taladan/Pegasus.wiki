@@ -77,3 +77,15 @@ _Help should follow the PEP257 style guide: (https://www.python.org/dev/peps/pep
 
 #### Interface Guide
 * Standardized interface rules for customizing/displaying front-facing information to the users
+
+---
+
+## Organization
+
+* If you fork Pegasus to work on a particular system, you need to put a comment in the [Issue]() that relates to its planning.  If no issue exists, one needs to be created so that progress can be tracked.  
+
+* Create a README.md file in the root of that system's directory.
+
+Use the README.md file as the place where you put your mocks, prototypes, any documentation information that is necessary to understanding where you're at, what you're doing, and what the structure is going to be. This will allow others to throw in a hand if they see something, and it will keep our code cleaner - if we have to think about what we're going to put down first, we'll end up thinking it through a little more clearly.
+
+That is not to suggest that you don't put your own style to your organization and planning, but we're also going to need to use the readme files to migrate to the Wiki (this should be in the backs of your minds as we plan, document, and code) as the last step in the process of releasing a 'working' product. The system's not done until the wiki's updated, so use the README as your project scratch pad if you need to. Lord knows I do.
